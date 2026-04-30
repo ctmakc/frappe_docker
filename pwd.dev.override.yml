@@ -1,0 +1,24 @@
+services:
+  backend:
+    volumes:
+      - /data/projects/erpnext/erpnext:/home/frappe/frappe-bench/apps/erpnext
+
+  queue-long:
+    volumes:
+      - /data/projects/erpnext/erpnext:/home/frappe/frappe-bench/apps/erpnext
+
+  queue-short:
+    volumes:
+      - /data/projects/erpnext/erpnext:/home/frappe/frappe-bench/apps/erpnext
+
+  scheduler:
+    volumes:
+      - /data/projects/erpnext/erpnext:/home/frappe/frappe-bench/apps/erpnext
+
+  websocket:
+    volumes:
+      - /data/projects/erpnext/erpnext:/home/frappe/frappe-bench/apps/erpnext
+
+  frontend:
+    volumes:
+      - /data/projects/erpnext/erpnext:/home/frappe/frappe-bench/apps/erpnext
